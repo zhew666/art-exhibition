@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <filter id="r"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter>
+  </defs>
+  <rect width="800" height="500" fill="#ece2cd"/>
+  <g filter="url(#r)">
+    <circle cx="160" cy="180" r="70" fill="#c83a2c"/>
+    <circle cx="220" cy="160" r="12" fill="#c83a2c"/>
+    <circle cx="120" cy="270" r="8" fill="#c83a2c"/>
+    <circle cx="450" cy="280" r="90" fill="#2c3e60"/>
+    <circle cx="380" cy="200" r="14" fill="#2c3e60"/>
+    <circle cx="640" cy="160" r="55" fill="#c9852e"/>
+    <circle cx="700" cy="260" r="18" fill="#c9852e"/>
+    <circle cx="560" cy="380" r="10" fill="#c9852e"/>
+    <path d="M80,400 L740,420" stroke="#1a1816" stroke-width="4" fill="none"/>
+    <circle cx="300" cy="380" r="30" fill="#1a1816"/>
+  </g>
+</svg>

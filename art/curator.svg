@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <filter id="r"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="2" seed="8"/><feDisplacementMap in="SourceGraphic" scale="12"/></filter>
+  </defs>
+  <rect width="700" height="900" fill="#ece2cd"/>
+  <g filter="url(#r)" fill="none" stroke="#1a1816" stroke-linecap="round">
+    <ellipse cx="350" cy="280" rx="120" ry="150" stroke-width="6"/>
+    <path d="M260,440 Q250,600 290,800" stroke-width="6"/>
+    <path d="M440,440 Q450,600 410,800" stroke-width="6"/>
+    <path d="M260,440 Q350,470 440,440" stroke-width="6"/>
+    <path d="M290,800 L410,800" stroke-width="6"/>
+    <path d="M310,260 Q330,275 350,260" stroke-width="4"/>
+    <path d="M380,260 Q400,275 420,260" stroke-width="4"/>
+    <path d="M340,350 Q360,365 380,350" stroke-width="4"/>
+    <path d="M230,200 Q280,140 350,150 Q420,140 470,200" stroke-width="6"/>
+    <rect x="295" y="540" width="110" height="80" fill="#c83a2c" stroke="none"/>
+  </g>
+</svg>
